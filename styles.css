@@ -1,13 +1,358 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&family=Saira:ital,wght@0,100..900;1,100..900&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap');
+
+
+.fontedit {
+  font-family: "Saira", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+}
+
 .navigation {
     display:flex;
     justify-content:space-between;
-    background-color: #DBE2EF;
+    background-color: #1C1C1C;
+    padding: 10px 20px;
+    align-items: center;
+    color: #FFFFFF;
+    padding-right: 10%;
+    padding-left: 10%;
+}
+
+.judul_title{
+    margin-top: -100px;
+    margin-left: 130px;
+    text-align: center;
+    color: #FFFFFF;
+}
+
+.nav_edit {
+    display: flex;
+    gap: 20px;
+    font-size: 18px;
 }
 
 .logo {
-width:100px;
+    width: 100px;
 }
 
 .gambar1{
-width:100%;
+    position: relative;
+    background-image: url('/gambar/garasi_autogarage.png');
+    height: 500px;
+    margin-bottom: 30px;
+    margin-right: -10vw;
+    margin-left: -10vw;
+}
+
+.header_text{
+    height: 100px;
+    width: 400px;
+    background-color: rgba(125, 125, 125, 0.285);
+    color: #ffffff;
+    position: absolute;
+    bottom: 80px;
+    left: 50px;
+    border-radius: 8px;
+}
+
+.area{
+        overflow: scroll;
+}
+
+.area0{
+    display: inline-flex;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 20px;
+    justify-items: center;
+    margin-top: 15px;
+    margin-bottom: 15px;
+
+
+
+}
+
+.gambarproduk1{
+    width: 150px;
+    height: auto;
+    margin-bottom: 15px;
+}
+
+.area1{
+    border: 1px rgb(0, 0, 0) solid;
+    border-radius: 10px;
+    width: 250px;
+    height: 400px;
+    padding: 20px;
+    color: #FFFFFF;
+    background-color: #1E293B;
+}
+
+.perusahaan{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:70px;
+    padding:20px;
+}
+
+.profile_perusahaan{
+    width: 470px;
+    height: 300px;
+    margin-bottom: 2%;
+
+}
+
+.text1{
+    display: grid;
+    justify-items: center;
+    width: 850px;
+    margin: auto;
+    margin-top: 50px;
+}
+
+.warna-text{
+    color: #FFFFFF;
+    background-color: #0A3D62;
+    margin-right: -10vw;
+    margin-left: -10vw;
+    padding-right: 150px;
+    padding-left: 150px;
+}
+.edit_text1{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:70px;
+    padding:50px;
+
+}
+
+.edit_text2{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:70px;
+    padding: 30px;
+}
+
+.temukan_kendaraan{
+    display: grid;
+    justify-items: center;
+    padding-top: 20px;
+    padding-bottom: 50px;
+}
+
+.footer{
+    display: grid;
+    grid-template-columns: auto auto auto auto auto;
+    margin: 50px auto auto auto auto;
+    justify-items: center;
+    background-color: #1C1C1C;
+    padding: 30px;
+    color: #FFFFFF;
+    padding-right: 4%;
+    padding-left: 4%;
+}
+
+.produk{
+    margin-top: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+a{
+    text-decoration: none;
+    color: #ffffff;
+}
+
+.tentang{
+    margin-top: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.bantuan{
+    margin-top: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.alamat{
+    margin-top: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.distributor{
+    margin-top: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.alamat{
+    margin-top: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+
+.about{
+    width: auto;
+    padding: 10px;
+    background-color: #0A3D62;
+    color: #FFFFFF;
+    margin-right: -10vw;
+    margin-left: -10vw;
+    padding-right: 150px;
+    padding-left: 150px;
+}
+
+.about_gambar{
+    width: 100%;
+    height: 30%;
+    margin-bottom: 50px;
+}
+
+.about_edit{
+    margin-right: -10vw;
+    margin-left: -10vw;
+}
+
+.about_title{
+    margin-top: -220px;
+    text-align: center;
+    color: #FFFFFF;
+}
+
+.about_isi{
+    margin-top: 75px;
+    text-align: center;
+    color: #FFFFFF;
+}
+
+.about_grid{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:70px;
+    padding-top: 30px;
+}
+
+.about_kualitas{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 20px;
+    text-align: center;
+    margin-top: 20px;
+    background-color: #0A3D62;
+    color: #FFFFFF;
+    padding: 10px;
+    margin-right: -10vw;
+    margin-left: -10vw;
+    padding-right: 150px;
+    padding-left: 150px;
+}
+
+.about_kerjasama{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:70px;
+    padding-top:30px;
+}
+
+.gambar_kerjasama{
+    width: 470px;
+    height: 300px;
+    margin-bottom: 2%;
+}
+
+.produk_card{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 20px;
+    justify-items: center;
+    margin-top: 15px;
+    margin-bottom: 15px;
+
+}
+
+.produk_card1{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 20px;
+    justify-items: center;
+    margin-top: 15px;
+    margin-bottom: 15px;
+
+}
+
+.produk_slide{
+    overflow: scroll;
+
+}
+
+.produk_slide2{
+    display: inline-flex;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 20px;
+    justify-items: center;
+    margin-top: 15px;
+    margin-bottom: 15px;
+
+}
+
+.produk1{
+    border: 1px rgb(0, 0, 0) solid;
+    border-radius: 10px;
+    width: 250px;
+    height: 400px;
+    padding: 20px;
+    color: #FFFFFF;
+    background-color: #1E293B;
+}
+
+.whatsapps{
+    text-align: center;
+}
+
+main{
+    padding-left: 10%;
+    padding-right: 10%;
+}
+
+
+
+@media (max-width: 700px) {
+    .area0 {
+        grid-template-columns: auto auto;
+    }
+
+    .perusahaan, .text1, .edit_text1, .edit_text2, .text_perusahaan {
+        grid-template-columns: auto;
+        width: 95%;
+        padding: 15px;
+    }
+
+    .about_grid{
+        display: grid;
+        grid-template-columns: auto;
+    }
+
+    .produk_card, .produk_card1{
+        grid-template-columns: auto auto;
+    }
+
+    .footer{
+        grid-template-columns: auto auto;
+    }
 }
